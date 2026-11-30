@@ -18,7 +18,7 @@ Vendas e compras simuladas, semente fixa. SupplyWatch e Commercial Pulse: Power 
 
 ## Python e IA
 
-- [opsatlas](https://github.com/JVCSampaio/opsatlas): procedimentos técnicos. Responde com o trecho e a revisão da fonte, e se abstém quando o acervo não tem a resposta. Busca lexical, RAG opcional e Kubernetes no CI.
+- [opsatlas](https://github.com/JVCSampaio/opsatlas): assistente de POPs para a linha de produção, feito para tablet. Responde com os passos do POP vigente, código e revisão; abre cartões de emergência fixos; se abstém quando não há POP e mostra à gerência quais faltam escrever. 30 de 30 na calibração e 18 de 18 num conjunto separado. [Demonstração](https://jvcsampaio.github.io/opsatlas/).
 - [churnlab](https://github.com/JVCSampaio/churnlab): cancelamento em 7.043 clientes de telecom. Regressão logística, Random Forest e XGBoost no MLflow. A logística venceu (ROC-AUC 0,840) e o corte encontra 90% dos cancelamentos.
 - [forgehand](https://github.com/JVCSampaio/forgehand): servidor MCP que delega código a um modelo local, em worktree Git sem o histórico da conversa. Adaptado, origem MIT creditada.
 
