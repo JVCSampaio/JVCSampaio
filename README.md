@@ -8,7 +8,7 @@ Ciência da Computação na Estácio, conclusão em 12/2026. [LinkedIn](https://
 
 <a href="https://jvcsampaio.github.io/ecommerce-analytics-react-powerbi/"><img src="https://raw.githubusercontent.com/JVCSampaio/ecommerce-analytics-react-powerbi/main/docs/dashboard.png" alt="Dashboard de vendas do e-commerce: receita, margem, pedidos e comparação anual" width="820"></a>
 
-- [pergunteoee](https://github.com/JVCSampaio/pergunteoee): Agente que responde perguntas em português sobre produção industrial: OEE, produção versus meta e paradas de linha. Base sintética, DuckDB, sqlglot, LLM local compatível com OpenAI, Streamlit, pytest e GitHub Actions.
+- [pergunteoee](https://github.com/JVCSampaio/pergunteoee): perguntas em português sobre OEE, produção contra meta e paradas de uma planta de panificação. SQL validado com sqlglot, DuckDB somente leitura, API FastAPI, interface Angular e LLM local opcional. A demonstração roda o DuckDB no navegador. [Demonstração](https://jvcsampaio.github.io/pergunteoee/).
 - [ecommerce-analytics-react-powerbi](https://github.com/JVCSampaio/ecommerce-analytics-react-powerbi): vendas, margem e logística de um e-commerce fictício. Modelo estrela, 17 medidas DAX e dashboard React. [Dashboard](https://jvcsampaio.github.io/ecommerce-analytics-react-powerbi/).
 - [supplywatch-analytics](https://github.com/JVCSampaio/supplywatch-analytics): compras e fornecedores em Óleo e Gás, com ETL, modelo estrela, OTIF, saldo vencido e índice de risco do fornecedor. Streamlit e PBIP de quatro páginas.
 - [commercial-pulse-analytics](https://github.com/JVCSampaio/commercial-pulse-analytics): receita, margem, descontos e devoluções em vendas B2B, com regressão comparada a um baseline sazonal, Streamlit e Power BI.
