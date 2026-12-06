@@ -1,7 +1,7 @@
 # João Vitor Sampaio
 
-I write GPU kernels and LLM inference runtimes, mostly for AMD RDNA 4.
-Computer science at Estácio, graduating December 2026. Rio de Janeiro, Brazil.
+Computer scientist. I write GPU kernels and LLM inference runtimes, mostly for
+AMD RDNA 4. Rio de Janeiro, Brazil.
 [LinkedIn](https://www.linkedin.com/in/jvcsampaio)
 
 ## GPU and inference
