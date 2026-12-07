@@ -1,6 +1,6 @@
 # João Vitor Sampaio
 
-Computer scientist. I write GPU kernels and LLM inference runtimes, mostly for
+Independent Computer scientist developer & quantum error correction explorer. I write GPU kernels and LLM inference runtimes, mostly for
 AMD RDNA 4. Rio de Janeiro, Brazil.
 
 ## GPU and inference
