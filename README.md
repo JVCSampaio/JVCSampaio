@@ -17,24 +17,18 @@ register-only sign negation for the IQ2 and IQ3 quant formats in the HIP backend
 22.4 % fewer vector ALU instructions on RDNA 4, bit-exact over every grid and sign
 combination, compiled for six AMD targets from RDNA 2 to MI300X.
 
-## Tools
+## Quantum error correction
 
-**[forgehand](https://github.com/JVCSampaio/forgehand)** is an MCP server that hands
-a bounded coding task to a local model. The work runs in its own Git worktree,
-touches only declared paths and runs only approved commands; the caller gets a
-receipt and a patch to review instead of the whole transcript.
+**[odd-lens-qec](https://github.com/JVCSampaio/odd-lens-qec)** is a header-only C++20
+min-sum BP + OSD-0 decoder with Python bindings, an exact bitmask minimum-distance
+certifier, and Stim circuit generators for compact qLDPC codes: 3D lens-space codes
+`[[81, 3, 5]]` and `[[153, 3, 6]]`, and a non-abelian two-block group algebra code
+`[[96, 8, 8]]`.
 
-## Applied AI and data
+**[koszul4d-qec](https://github.com/JVCSampaio/koszul4d-qec)** is a family of 4D
+Koszul single-shot qLDPC codes with `k = 12` and no 4-cycles, including
+`[[126, 12, 7]]` and `[[144, 12, 8]]` with exact distance, interleaved Stim
+circuits, and an AVX2 decoder that runs eight BP instances side by side in SIMD
+registers without falling back to OSD.
 
-- **[pergunteoee](https://github.com/JVCSampaio/pergunteoee)**: questions in
-  Portuguese about factory OEE, output and downtime, answered with SQL that is
-  parsed and checked before it runs on read-only DuckDB.
-  [Demo in the browser](https://jvcsampaio.github.io/pergunteoee/).
-- **[opsatlas](https://github.com/JVCSampaio/opsatlas)**: a tablet assistant for
-  standard operating procedures on a production line. It answers from the
-  procedure in force and abstains when none exists.
-  [Demo](https://jvcsampaio.github.io/opsatlas/).
-- **[dataforge](https://github.com/JVCSampaio/dataforge)**: incremental ingestion
-  with a data-quality report per run, PostgreSQL and a FastAPI layer.
-
-C++, HIP/ROCm, Python, SQL, Rust.
+C++, HIP/ROCm, Python, Stim, Rust.
