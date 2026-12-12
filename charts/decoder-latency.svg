@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="316" viewBox="0 0 920 316" role="img" aria-labelledby="title desc"><title id="title">Koszul4D  ·  p99 latency per decoding step (ms)</title><desc id="desc">Koszul 144 50.80329599673858 vs 3.24581396484375 ms. Hadamard 96 11.322324000720982 vs 0.36286001586914063 ms</desc>
+<rect width="920" height="316" rx="16" fill="#101c2c"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f0f6fc">
+<text x="28" y="40" fill="#f0f6fc" font-size="27" font-weight="650">Koszul4D  ·  p99 latency per decoding step (ms)</text>
+<text x="28" y="70" fill="#c6d5e7" font-size="18" font-weight="400">Single CPU thread   /   Window of two detector layers   /   p = 0.002   /   Lower is faster</text>
+<rect x="28" y="90" width="16" height="16" fill="#94b6fa" rx="3"/>
+<text x="54" y="105" fill="#f0f6fc" font-size="18" font-weight="600">BpLsdDecoder 2.4.1</text>
+<rect x="334" y="90" width="16" height="16" fill="#52d9c2" rx="3"/>
+<text x="360" y="105" fill="#f0f6fc" font-size="18" font-weight="600">AVX2 Relay-BP with guided decimation</text>
+<text x="28" y="164" fill="#f0f6fc" font-size="20" font-weight="600">Koszul 144</text>
+<rect x="210" y="136" width="576" height="17" fill="#94b6fa" rx="3"/>
+<text x="796" y="152" fill="#f0f6fc" font-size="18" font-weight="500">50.80</text>
+<rect x="210" y="162" width="37" height="17" fill="#52d9c2" rx="3"/>
+<text x="257" y="178" fill="#f0f6fc" font-size="18" font-weight="500">3.25</text>
+<text x="28" y="243" fill="#f0f6fc" font-size="20" font-weight="600">Hadamard 96</text>
+<rect x="210" y="215" width="128" height="17" fill="#94b6fa" rx="3"/>
+<text x="348" y="231" fill="#f0f6fc" font-size="18" font-weight="500">11.32</text>
+<rect x="210" y="241" width="4" height="17" fill="#52d9c2" rx="3"/>
+<text x="224" y="257" fill="#f0f6fc" font-size="18" font-weight="500">0.36</text>
+</g>
+</svg>
