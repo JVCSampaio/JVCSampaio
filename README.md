@@ -16,6 +16,8 @@ I also write GPU kernels for language model inference on AMD hardware.
 | --- | --- |
 | Koszul4D-QEC | [Software v0.3.1](https://doi.org/10.5281/zenodo.25004501) · [Preprint v2 archive](https://doi.org/10.5281/zenodo.25101527) · [Revised preprint (PDF)](https://github.com/JVCSampaio/koszul4d-qec/releases/download/preprint-v2/koszul4d_preprint.pdf) · [LaTeX source](https://github.com/JVCSampaio/koszul4d-qec/blob/main/paper/koszul4d_preprint.tex) |
 | Single-shot escape and homological dimensional jumping | [Preprint source and verification suite](https://github.com/JVCSampaio/koszul4d-singleshot-escape) |
+| QuditStim v0.1.1 | [Zenodo software archive · DOI 10.5281/zenodo.25513451](https://doi.org/10.5281/zenodo.25513451) |
+| Koszul4D Trinomial v0.1.0 | [Zenodo software archive · DOI 10.5281/zenodo.25513495](https://doi.org/10.5281/zenodo.25513495) |
 | Odd-Lens-QEC v0.1.0 | [Zenodo software archive · DOI 10.5281/zenodo.24917152](https://doi.org/10.5281/zenodo.24917152) |
 
 ## Quantum error correction and fault tolerance
