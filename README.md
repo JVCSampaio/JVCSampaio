@@ -2,7 +2,7 @@
 
 **Independent researcher & research engineer** · Rio de Janeiro, Brazil
 
-[Research website](https://jvcsampaio.github.io/) · [ORCID 0009-0007-5090-0524](https://orcid.org/0009-0007-5090-0524) · [Publications & software](#publications-and-software) · [Contact](mailto:costa.sampaio163@gmail.com)
+[ORCID 0009-0007-5090-0524](https://orcid.org/0009-0007-5090-0524) · [Publications & software](#publications-and-software) · [Contact](mailto:costa.sampaio163@gmail.com)
 
 I design quantum error-correcting codes and build fast decoders and simulators to test them. One question connects much of my work: how much syndrome history does a decoder need to recover reliably? I publish distance certificates, circuit-level simulations and experiments that changed my mind.
 
