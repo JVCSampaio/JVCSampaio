@@ -38,7 +38,7 @@ On a Ryzen 5 5600, QuditStim ran **640 million two-cycle memory experiments per 
 
 ![Simulation throughput for five qutrit codes. Surface distance 3 reached 1,269 million shots per second for one cycle and 640 million for two.](charts/qutrit-throughput.svg)
 
-[Benchmark data](https://github.com/JVCSampaio/quditstim/blob/v0.1.1/benchmarks/bench_results.json) · [Wheel tests](https://github.com/JVCSampaio/quditstim/actions/runs/49038188326)
+[Benchmark data](https://github.com/JVCSampaio/quditstim/blob/v0.1.1/benchmarks/bench_results.json) · [Wheel tests](https://github.com/JVCSampaio/quditstim/actions/workflows/wheels.yml)
 
 ## Quantum error correction and fault tolerance
 
