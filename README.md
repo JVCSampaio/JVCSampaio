@@ -16,11 +16,13 @@ I publish distance certificates, circuit-level simulations and experiments that 
 
 | Project | Research question | Start here |
 | --- | --- | --- |
+| [Koszul4D Universal Logic](https://github.com/JVCSampaio/koszul4d-universal-logic) | How can you run addressable CNOTs and magic-state injection inside a 30-logical 4D block with only +1 CNOT layer and zero excess spectator crosstalk? | [Run the certificate suite](https://github.com/JVCSampaio/koszul4d-universal-logic/blob/main/scripts/verify_all_certificates.py) |
+| [Lipschitz 4D Toric Codes](https://github.com/JVCSampaio/lipschitz-4d-qec) | Can weight-6 4D toric quotients break $d^2/n = 2/3$, self-correct thermally without gadget penalties, and run in 72–90 trapped-ion qubits? | [Run the theorem verifier](https://github.com/JVCSampaio/lipschitz-4d-qec/blob/main/scripts/verify_all_theorems.py) |
 | [Koszul4D-QEC](https://github.com/JVCSampaio/koszul4d-qec) | How quickly can a decoder use two layers of syndrome data? | [Run the checks](https://github.com/JVCSampaio/koszul4d-qec#quick-start) |
-| [Koszul4D Trinomial](https://github.com/JVCSampaio/koszul4d-trinomial) | How can 186 data qubits encode 30 logical qubits with 13 layers of CNOT gates for syndrome extraction? | [Inspect the certificates](https://github.com/JVCSampaio/koszul4d-trinomial#verification) |
+| [PACF · Fermionic Encodings](https://github.com/JVCSampaio/fermion-parity-qec) | How few qubits can simulate 2D spinful Fermi–Hubbard interactions with weight-2 Hubbard-$U$ and flag-free $d_{\mathrm{circ}}=2$ error detection? | [Run the verification suite](https://github.com/JVCSampaio/fermion-parity-qec/blob/main/tests/verify_all_d2.py) |
 | [QuditStim](https://github.com/JVCSampaio/quditstim) | How often does recovery fail when the circuit uses three-level systems? | [Run a qutrit experiment](https://github.com/JVCSampaio/quditstim#quick-start) |
 
-For an independent check of code distances and Stim circuits, [run the Odd-Lens verification suite](https://github.com/JVCSampaio/odd-lens-qec#verify-the-examples).
+For an independent check of 3D lens-space distances and Stim circuits, [run the Odd-Lens verification suite](https://github.com/JVCSampaio/odd-lens-qec#verify-the-examples).
 
 ## Selected measurements
 
@@ -41,6 +43,22 @@ On a Ryzen 5 5600, QuditStim ran **640 million two-cycle memory experiments per 
 [Benchmark data](https://github.com/JVCSampaio/quditstim/blob/v0.1.1/benchmarks/bench_results.json) · [Wheel tests](https://github.com/JVCSampaio/quditstim/actions/workflows/wheels.yml)
 
 ## Quantum error correction and fault tolerance
+
+### [Koszul4D Universal Logic](https://github.com/JVCSampaio/koszul4d-universal-logic)
+
+I built and circuit-level verified a universal addressable logic stack on 4D single-shot trinomial Koszul codes (`K186 [[186, 30, 9*]]` and `K378 [[378, 36, <=12]]`): Depth-1 shifted Hodge `Fold-H`/`Fold-CZ`, complete 30/30 simple 6-regular gauging graphs, and universal **Depth-14 (+1 CNOT tick)** compression for selective $Z_0$ gauging, Surface Code ($d=5,7,9$) magic-state bridges, and 5-phase two-merge selective `CNOT`.
+
+At $p = 10^{-3}$ (`SI1000-1x`, 50,000 shots), the $d=9$ magic bridge uses **7.19× fewer bare qubits** than a 30-logical planar Surface Code register (`695` vs. `4,996` bare; `8.68×` vs. `6,030` with $+25\%$ routing) with zero statistically significant excess spectator crosstalk against isolated bulk controls ($p_{\mathrm{Fisher}} \in [0.25, 1.00]$). Selective surgery still requires $O(d)$ rounds and $W \ge d+1$ decoding windows (whereas 4D bulk spectators hold `0 / 870,000` failures at $W=3$), and we report an explicit Pareto comparison against `IBM Gross [[144, 12, 12]]`.
+
+[Certificate verifier](https://github.com/JVCSampaio/koszul4d-universal-logic/blob/main/scripts/verify_all_certificates.py) · [Manuscript source](https://github.com/JVCSampaio/koszul4d-universal-logic/blob/main/paper/koszul4d_universal_logic.tex)
+
+### [Lipschitz 4D Toric Codes](https://github.com/JVCSampaio/lipschitz-4d-qec)
+
+I generalized rotated 4D toric quotients to integer Lipschitz quaternions while preserving exact weight-6 stabilizers, degree-4 qubits, girth $>4$, and Hodge self-duality ($d_X = d_Z$). Symmetry-broken HiGHS MILP certifies `Q(2,1,1,0) = [[216, 6, 12*]]` and **`Q(2,1,1,1) = [[294, 6, 15*]]`**, exceeding the Microsoft 4D Hadamard ratio $d^2/n = 2/3$ at $d^2/n = 225/294 = 0.7653$ ($k d^2/n = 4.592$ vs. $4.000$, capturing $98.90\%$ of the continuous $d^2/n$ supremum).
+
+Uncensored multi-threaded C++20 Davies thermal-bath KMC up to $t = 10^8$ (with `0/35` `BP+OSD-CS10` readout rescues) shows 20×–>200× longer passive memory lifetimes than the 486-qubit 4D cubic toric code at matched $w_S=6, J=1$. The repository also includes an exact non-crossing sheared $7\times 7$ AOD neutral-atom compiler (`15.38 -> 0` ghost hits, zero extra waves), heralded erasure simulations above $2.5\%$, and 1-flagged MCMR `[[54, 6, 6*]]` OpenQASM 3.0 circuits in `72`–`90` qubits (`20.6×` below break-even under trapped-ion Helios noise). All instances in this family remain fixed at $k=6$.
+
+[Theorem verifier](https://github.com/JVCSampaio/lipschitz-4d-qec/blob/main/scripts/verify_all_theorems.py) · [Manuscript source](https://github.com/JVCSampaio/lipschitz-4d-qec/blob/main/paper/lipschitz4d_prx.tex)
 
 ### [Koszul4D-QEC](https://github.com/JVCSampaio/koszul4d-qec)
 
@@ -80,7 +98,9 @@ print(run.audit_passed, run.fails_corr, run.shots)  # True 0 4096
 
 ### [PACF · Compact fermionic encodings](https://github.com/JVCSampaio/fermion-parity-qec)
 
-How many qubits does it take to simulate interacting fermions and still detect a single-qubit error? I study two-dimensional fermion-to-qubit mappings for the Fermi–Hubbard model. The project combines distance-two algebraic certificates with Stim simulations of local syndrome extraction.
+How many qubits does it take to simulate 2D spinful Fermi–Hubbard models while detecting every single-qubit circuit fault? Sharing one $X$-parity ancilla across spin layers cancels the ancilla identically out of every on-site Hubbard-$U$ interaction ($w(U) = 2$, $-50\%$ vs. GSE) at `1.500`–`1.583` qubits/spin-orbital, with flag-free Zero-Hook scheduling (`0/0` weight-1 DEM hooks in Stim 1.16.0), exact first-order $c_1$ analysis, idle-noise sensitivity audits, and exact continuous non-Clifford ($e^{-i\theta H}$) dimer verification (`1.72×`–`5.95×` lower state infidelity than GSE).
+
+[Verification suite](https://github.com/JVCSampaio/fermion-parity-qec/blob/main/tests/verify_all_d2.py) · [Quantum manuscript source](https://github.com/JVCSampaio/fermion-parity-qec/blob/main/manuscript/pacf_d2_quantum.tex) · [Archived release on Zenodo](https://doi.org/10.5281/zenodo.25513573)
 
 ## High-performance computing
 
@@ -108,12 +128,13 @@ In [PR #33207](https://github.com/ggml-org/llama.cpp/pull/33207), I proposed a r
 
 | Work | Material |
 | --- | --- |
+| Koszul4D Universal Logic v0.1.1 | [Release v0.1.1](https://github.com/JVCSampaio/koszul4d-universal-logic/releases/tag/v0.1.1) · [LaTeX source](https://github.com/JVCSampaio/koszul4d-universal-logic/blob/main/paper/koszul4d_universal_logic.tex) · [CI verification](https://github.com/JVCSampaio/koszul4d-universal-logic/actions) |
+| Lipschitz 4D Toric Codes v0.1.0 | [Repository & OpenQASM 3.0](https://github.com/JVCSampaio/lipschitz-4d-qec) · [LaTeX source](https://github.com/JVCSampaio/lipschitz-4d-qec/blob/main/paper/lipschitz4d_prx.tex) · [CI verification](https://github.com/JVCSampaio/lipschitz-4d-qec/actions) |
+| PACF · Fermionic encodings | [DOI 10.5281/zenodo.25513573](https://doi.org/10.5281/zenodo.25513573) · [Quantum LaTeX source](https://github.com/JVCSampaio/fermion-parity-qec/blob/main/manuscript/pacf_d2_quantum.tex) |
 | Koszul4D-QEC | [Software v0.3.1](https://doi.org/10.5281/zenodo.25004501) · [Preprint v2 archive](https://doi.org/10.5281/zenodo.25101527) · [Revised preprint (PDF)](https://github.com/JVCSampaio/koszul4d-qec/releases/download/preprint-v2/koszul4d_preprint.pdf) · [LaTeX source](https://github.com/JVCSampaio/koszul4d-qec/blob/main/paper/koszul4d_preprint.tex) |
-| Single-shot escape and homological dimensional jumping | [Preprint source and verification suite](https://github.com/JVCSampaio/koszul4d-singleshot-escape) |
+| Koszul4D Trinomial v0.1.0 | [DOI 10.5281/zenodo.25513495](https://doi.org/10.5281/zenodo.25513495) · [LaTeX source](https://github.com/JVCSampaio/koszul4d-trinomial/blob/main/paper/koszul4d_trinomial.tex) |
+| Single-Shot Escape v0.2.4 | [DOI 10.5281/zenodo.25513551](https://doi.org/10.5281/zenodo.25513551) · [Preprint source and verification suite](https://github.com/JVCSampaio/koszul4d-singleshot-escape) |
 | QuditStim v0.1.1 | [DOI 10.5281/zenodo.25513451](https://doi.org/10.5281/zenodo.25513451) |
-| Koszul4D Trinomial v0.1.0 | [DOI 10.5281/zenodo.25513495](https://doi.org/10.5281/zenodo.25513495) |
-| Single-Shot Escape v0.2.4 | [DOI 10.5281/zenodo.25513551](https://doi.org/10.5281/zenodo.25513551) |
-| PACF · Fermionic encodings | [DOI 10.5281/zenodo.25513573](https://doi.org/10.5281/zenodo.25513573) |
 | Squid9070 · AMD inference | [DOI 10.5281/zenodo.25513622](https://doi.org/10.5281/zenodo.25513622) |
 | Odd-Lens-QEC v0.1.0 | [DOI 10.5281/zenodo.24917152](https://doi.org/10.5281/zenodo.24917152) |
 
@@ -121,4 +142,4 @@ In [PR #33207](https://github.com/ggml-org/llama.cpp/pull/33207), I proposed a r
 
 [Email me](mailto:costa.sampaio163@gmail.com) about independent reproductions, sponsored research, industrial R&D partnerships or research engineering roles.
 
-**Tools** · C++20 · Python · HIP/ROCm · SIMD/AVX2 · Stim · Rust
+**Tools** · C++20 · Python · HIP/ROCm · SIMD/AVX2 · Stim · OpenQASM 3.0 · HiGHS MILP · Rust
